@@ -1,20 +1,23 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
+
     <!-- ====== PRIMARY SEO META TAGS ====== -->
     <title>Moein Rezaie (معین رضایی) | Backend Software Engineer</title>
-    <meta name="description" content="Moein Rezaie (معین رضایی) is a Backend Software Engineer working with Python, Django, FastAPI, distributed services, microservices, and production backend systems.">
-    <meta name="keywords" content="Moein Rezaie, معین رضایی, Backend Software Engineer, Python, Django, Django REST Framework, FastAPI, Distributed Systems, Microservices, PostgreSQL, gRPC, Observability, Mazandaran">
+    <meta name="description"
+        content="Moein Rezaie (معین رضایی) is a Backend Software Engineer working with Python, Django, FastAPI, distributed services, microservices, and production backend systems.">
+    <meta name="keywords"
+        content="Moein Rezaie, معین رضایی, Backend Software Engineer, Python, Django, Django REST Framework, FastAPI, Distributed Systems, Microservices, PostgreSQL, gRPC, Observability, Mazandaran">
     <meta name="author" content="Moein Rezaie">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-    
+
     <!-- ====== GOOGLE SITE VERIFICATION ====== -->
     <!-- نکته: اگر کد تأیید گوگل شما طولانی‌تر از این است، مقدار content را با کد دقیق خود جایگزین کنید -->
     <meta name="google-site-verification" content="d5f069bdee723046" />
-    
+
     <!-- Canonical URL (جلوگیری از محتوای تکراری) -->
     <link rel="canonical" href="https://moeinrezai.github.io/">
 
@@ -22,7 +25,8 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://moeinrezai.github.io/">
     <meta property="og:title" content="Moein Rezaie (معین رضایی) | Backend Software Engineer">
-    <meta property="og:description" content="Backend Software Engineer working with Python, Django, FastAPI, distributed services, microservices, and production backend systems.">
+    <meta property="og:description"
+        content="Backend Software Engineer working with Python, Django, FastAPI, distributed services, microservices, and production backend systems.">
     <meta property="og:image" content="https://moeinrezai.github.io/assets/images/my-pic.png">
     <meta property="og:locale" content="en_US">
     <meta property="og:locale:alternate" content="fa_IR">
@@ -31,7 +35,8 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://moeinrezai.github.io/">
     <meta name="twitter:title" content="Moein Rezaie (معین رضایی) | Backend Software Engineer">
-    <meta name="twitter:description" content="Backend Software Engineer working with Python, Django, FastAPI, distributed services, microservices, and production backend systems.">
+    <meta name="twitter:description"
+        content="Backend Software Engineer working with Python, Django, FastAPI, distributed services, microservices, and production backend systems.">
     <meta name="twitter:image" content="https://moeinrezai.github.io/assets/images/my-pic.png">
 
     <!-- ====== SCHEMA.ORG JSON-LD (حیاتی‌ترین بخش سئو برای اشخاص) ====== -->
@@ -90,11 +95,20 @@
     <!-- Google Font: Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap"
+        rel="stylesheet">
 
     <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        html { scroll-behavior: smooth; }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
         body {
             font-family: 'Inter', sans-serif;
             background: #0b0e14;
@@ -103,7 +117,7 @@
             position: relative;
             line-height: 1.6;
         }
-        
+
         /* Subtle Animated Background Glow */
         body::before {
             content: '';
@@ -117,6 +131,7 @@
             z-index: -1;
             animation: float 15s infinite ease-in-out;
         }
+
         body::after {
             content: '';
             position: fixed;
@@ -129,12 +144,24 @@
             z-index: -1;
             animation: float 20s infinite ease-in-out reverse;
         }
+
         @keyframes float {
-            0%, 100% { transform: translate(0, 0); }
-            50% { transform: translate(30px, 50px); }
+
+            0%,
+            100% {
+                transform: translate(0, 0);
+            }
+
+            50% {
+                transform: translate(30px, 50px);
+            }
         }
 
-        .container { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
 
         /* ====== GLASS EFFECT ====== */
         .glass {
@@ -143,9 +170,11 @@
             -webkit-backdrop-filter: blur(12px);
             border: 1px solid rgba(255, 255, 255, 0.06);
         }
+
         .glass-hover {
             transition: all 0.3s ease;
         }
+
         .glass-hover:hover {
             border-color: rgba(99, 102, 241, 0.5);
             box-shadow: 0 8px 30px -8px rgba(99, 102, 241, 0.2);
@@ -162,6 +191,7 @@
             letter-spacing: 0.01em;
             display: inline-block;
         }
+
         .skill-tag:hover {
             background: rgba(99, 102, 241, 0.25);
             transform: translateY(-2px);
@@ -175,6 +205,7 @@
             position: relative;
             display: inline-block;
         }
+
         .profile-img-wrapper::before {
             content: '';
             position: absolute;
@@ -186,11 +217,13 @@
             opacity: 0.7;
             transition: all 0.4s ease;
         }
+
         .profile-img-wrapper:hover::before {
             inset: -10px;
             opacity: 1;
             filter: blur(18px);
         }
+
         .profile-img {
             width: 260px;
             height: 260px;
@@ -203,12 +236,18 @@
             position: relative;
             z-index: 1;
         }
+
         .profile-img:hover {
             transform: scale(1.03);
             border-color: rgba(99, 102, 241, 0.9);
         }
+
         @media (min-width: 768px) {
-            .profile-img { width: 340px; height: 340px; border-radius: 2.5rem; }
+            .profile-img {
+                width: 340px;
+                height: 340px;
+                border-radius: 2.5rem;
+            }
         }
 
         /* ====== BADGE STYLING ====== */
@@ -216,13 +255,13 @@
             display: inline-flex;
             align-items: center;
             gap: 0.4rem;
-            background: rgba(255,255,255,0.05);
+            background: rgba(255, 255, 255, 0.05);
             padding: 0.4rem 0.9rem;
             border-radius: 9999px;
             font-size: 0.85rem;
             font-weight: 500;
             color: #d1d5db;
-            border: 1px solid rgba(255,255,255,0.08);
+            border: 1px solid rgba(255, 255, 255, 0.08);
         }
 
         /* ====== INFO CHIPS ====== */
@@ -238,34 +277,79 @@
             color: #c7d2fe;
             transition: all 0.3s;
         }
+
         .info-chip:hover {
             background: rgba(99, 102, 241, 0.15);
             border-color: rgba(99, 102, 241, 0.4);
         }
-        .info-chip i { color: #818cf8; }
+
+        .info-chip i {
+            color: #818cf8;
+        }
 
         /* ====== SWIPER & GLIGHTBOX ====== */
-        .swiper { width: 100%; border-radius: 1rem; overflow: hidden; }
+        .swiper {
+            width: 100%;
+            border-radius: 1rem;
+            overflow: hidden;
+        }
+
         .swiper-slide img {
-            width: 100%; height: 240px; object-fit: cover; border-radius: 0.75rem;
-            transition: transform 0.3s; cursor: pointer;
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+            border-radius: 0.75rem;
+            transition: transform 0.3s;
+            cursor: pointer;
         }
-        .swiper-slide img:hover { transform: scale(1.02); }
-        .swiper-button-next, .swiper-button-prev {
-            color: #818cf8 !important; background: rgba(0, 0, 0, 0.5);
-            width: 36px; height: 36px; border-radius: 50%; backdrop-filter: blur(4px);
+
+        .swiper-slide img:hover {
+            transform: scale(1.02);
         }
-        .swiper-button-next::after, .swiper-button-prev::after { font-size: 1.2rem !important; font-weight: 700; }
-        .swiper-pagination-bullet { background: #818cf8 !important; opacity: 0.6; }
-        .swiper-pagination-bullet-active { opacity: 1; background: #818cf8 !important; }
-        
-        @media (max-width: 768px) { .swiper-slide img { height: 180px; } }
+
+        .swiper-button-next,
+        .swiper-button-prev {
+            color: #818cf8 !important;
+            background: rgba(0, 0, 0, 0.5);
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            backdrop-filter: blur(4px);
+        }
+
+        .swiper-button-next::after,
+        .swiper-button-prev::after {
+            font-size: 1.2rem !important;
+            font-weight: 700;
+        }
+
+        .swiper-pagination-bullet {
+            background: #818cf8 !important;
+            opacity: 0.6;
+        }
+
+        .swiper-pagination-bullet-active {
+            opacity: 1;
+            background: #818cf8 !important;
+        }
+
+        @media (max-width: 768px) {
+            .swiper-slide img {
+                height: 180px;
+            }
+        }
 
         /* ====== SCROLL TO TOP ====== */
         #scrollToTop {
-            opacity: 0; pointer-events: none; transition: all 0.3s ease;
+            opacity: 0;
+            pointer-events: none;
+            transition: all 0.3s ease;
         }
-        #scrollToTop.visible { opacity: 1; pointer-events: auto; }
+
+        #scrollToTop.visible {
+            opacity: 1;
+            pointer-events: auto;
+        }
 
         /* ====== EXPERIENCE LIST ====== */
         .exp-list li {
@@ -275,6 +359,7 @@
             color: #cbd5e1;
             font-size: 0.95rem;
         }
+
         .exp-list li::before {
             content: '▸';
             position: absolute;
@@ -295,7 +380,10 @@
             padding-bottom: 0.75rem;
             border-bottom: 2px solid rgba(99, 102, 241, 0.2);
         }
-        .section-title i { color: #818cf8; }
+
+        .section-title i {
+            color: #818cf8;
+        }
 
         /* ====== ACCESSIBILITY & MOTION ====== */
         a:focus-visible,
@@ -305,8 +393,13 @@
         }
 
         @media (prefers-reduced-motion: reduce) {
-            html { scroll-behavior: auto; }
-            *, *::before, *::after {
+            html {
+                scroll-behavior: auto;
+            }
+
+            *,
+            *::before,
+            *::after {
                 animation-duration: 0.01ms !important;
                 animation-iteration-count: 1 !important;
                 transition-duration: 0.01ms !important;
@@ -325,6 +418,7 @@
             flex-direction: column;
             gap: 0.75rem;
         }
+
         .nav-dot a {
             width: 10px;
             height: 10px;
@@ -332,13 +426,21 @@
             background: rgba(255, 255, 255, 0.2);
             transition: all 0.3s;
         }
-        .nav-dot a:hover, .nav-dot a.active {
+
+        .nav-dot a:hover,
+        .nav-dot a.active {
             background: #818cf8;
             transform: scale(1.3);
         }
-        @media (max-width: 1024px) { .nav-dot { display: none; } }
+
+        @media (max-width: 1024px) {
+            .nav-dot {
+                display: none;
+            }
+        }
     </style>
 </head>
+
 <body>
 
     <!-- Navigation Dots (Desktop Only) -->
@@ -351,7 +453,8 @@
     </nav>
 
     <!-- Scroll to Top Button -->
-    <button id="scrollToTop" type="button" aria-label="Scroll to top" class="fixed bottom-8 right-8 bg-indigo-600 text-white w-12 h-12 rounded-full shadow-lg shadow-indigo-500/30 hover:bg-indigo-700 z-50 flex items-center justify-center text-lg">
+    <button id="scrollToTop" type="button" aria-label="Scroll to top"
+        class="fixed bottom-8 right-8 bg-indigo-600 text-white w-12 h-12 rounded-full shadow-lg shadow-indigo-500/30 hover:bg-indigo-700 z-50 flex items-center justify-center text-lg">
         <i class="fas fa-arrow-up"></i>
     </button>
 
@@ -360,32 +463,35 @@
     <!-- ============================================================ -->
     <header id="home" class="container py-12 md:py-16">
         <div class="flex flex-col md:flex-row-reverse items-center md:items-center gap-10 md:gap-14">
-            
+
             <!-- Avatar - Right Side on Desktop -->
             <div class="flex-shrink-0 flex flex-col items-center gap-5">
                 <div class="profile-img-wrapper">
-                    <img src="assets/images/my-pic.png" alt="Moein Rezaie - Backend Software Engineer" class="profile-img">
+                    <img src="assets/images/my-pic.png" alt="Moein Rezaie - Backend Software Engineer"
+                        class="profile-img">
                 </div>
-                
+
                 <!-- GitHub Stats -->
                 <div class="flex flex-wrap justify-center gap-3 mt-2">
                     <span class="badge">
-                        <i class="fas fa-star text-yellow-400"></i> 
+                        <i class="fas fa-star text-yellow-400"></i>
                         <span id="totalStars" class="ml-1"><i class="fas fa-spinner fa-spin text-xs"></i></span> Stars
                     </span>
-                    <img src="https://komarev.com/ghpvc/?username=moeinrezai&color=6366f1&style=flat-square&label=Views" 
-                         alt="Moein Rezaie GitHub Profile Views" class="h-7 rounded-md" title="Real GitHub Profile Views">
+                    <img src="https://komarev.com/ghpvc/?username=moeinrezai&color=6366f1&style=flat-square&label=Views"
+                        alt="Moein Rezaie GitHub Profile Views" class="h-7 rounded-md"
+                        title="Real GitHub Profile Views">
                 </div>
             </div>
 
             <!-- Info - Left Side on Desktop -->
             <div class="flex-1 text-center md:text-left">
-                <div class="inline-block px-3 py-1 bg-indigo-500/10 border border-indigo-500/30 rounded-full text-xs text-indigo-300 font-semibold uppercase tracking-wider mb-4">
+                <div
+                    class="inline-block px-3 py-1 bg-indigo-500/10 border border-indigo-500/30 rounded-full text-xs text-indigo-300 font-semibold uppercase tracking-wider mb-4">
                     BACKEND SOFTWARE ENGINEER · DISTRIBUTED SYSTEMS
                 </div>
-                
+
                 <h1 class="text-4xl md:text-6xl font-black text-white tracking-tight mb-3">Moein Rezaie</h1>
-                
+
                 <!-- Typing Animation -->
                 <p class="text-xl md:text-2xl text-indigo-400 font-medium h-9" aria-live="off">
                     <span id="typing-text"></span><span class="animate-pulse text-indigo-300">|</span>
@@ -395,8 +501,8 @@
                 <div class="flex flex-wrap justify-center md:justify-start gap-3 mt-6">
                     <span class="info-chip">
                         <i class="fas fa-map-marker-alt"></i> Mazandaran, Iran</span>
-                    
-                    
+
+
                     <span class="info-chip">
                         <i class="fas fa-envelope"></i> moeinrezaie516@gmail.com
                     </span>
@@ -404,19 +510,24 @@
 
                 <!-- Social Links -->
                 <div class="flex flex-wrap justify-center md:justify-start gap-3 mt-6">
-                    <a href="https://github.com/moeinrezai" target="_blank" rel="noopener noreferrer" class="glass px-5 py-2.5 rounded-xl text-sm font-medium hover:text-white hover:border-indigo-500 hover:bg-indigo-500/10 transition flex items-center gap-2">
+                    <a href="https://github.com/moeinrezai" target="_blank" rel="noopener noreferrer"
+                        class="glass px-5 py-2.5 rounded-xl text-sm font-medium hover:text-white hover:border-indigo-500 hover:bg-indigo-500/10 transition flex items-center gap-2">
                         <i class="fab fa-github text-lg"></i> GitHub
                     </a>
-                    <a href="https://linkedin.com/in/moein-rezaie-846a61349" target="_blank" rel="noopener noreferrer" class="glass px-5 py-2.5 rounded-xl text-sm font-medium hover:text-white hover:border-indigo-500 hover:bg-indigo-500/10 transition flex items-center gap-2">
+                    <a href="https://linkedin.com/in/moein-rezaie-846a61349" target="_blank" rel="noopener noreferrer"
+                        class="glass px-5 py-2.5 rounded-xl text-sm font-medium hover:text-white hover:border-indigo-500 hover:bg-indigo-500/10 transition flex items-center gap-2">
                         <i class="fab fa-linkedin-in text-lg"></i> LinkedIn
                     </a>
-                    <a href="https://t.me/moein9401" target="_blank" rel="noopener noreferrer" class="glass px-5 py-2.5 rounded-xl text-sm font-medium hover:text-white hover:border-indigo-500 hover:bg-indigo-500/10 transition flex items-center gap-2">
+                    <a href="https://t.me/moein9401" target="_blank" rel="noopener noreferrer"
+                        class="glass px-5 py-2.5 rounded-xl text-sm font-medium hover:text-white hover:border-indigo-500 hover:bg-indigo-500/10 transition flex items-center gap-2">
                         <i class="fab fa-telegram-plane text-lg"></i> Telegram
                     </a>
-                    <a href="mailto:moeinrezaie516@gmail.com" class="glass px-5 py-2.5 rounded-xl text-sm font-medium hover:text-white hover:border-indigo-500 hover:bg-indigo-500/10 transition flex items-center gap-2">
+                    <a href="mailto:moeinrezaie516@gmail.com"
+                        class="glass px-5 py-2.5 rounded-xl text-sm font-medium hover:text-white hover:border-indigo-500 hover:bg-indigo-500/10 transition flex items-center gap-2">
                         <i class="fas fa-envelope text-lg"></i> Email
                     </a>
-                    <a href="tel:+989113057167" class="glass px-5 py-2.5 rounded-xl text-sm font-medium hover:text-white hover:border-indigo-500 hover:bg-indigo-500/10 transition flex items-center gap-2">
+                    <a href="tel:+989113057167"
+                        class="glass px-5 py-2.5 rounded-xl text-sm font-medium hover:text-white hover:border-indigo-500 hover:bg-indigo-500/10 transition flex items-center gap-2">
                         <i class="fas fa-phone-alt text-lg"></i> Call
                     </a>
                 </div>
@@ -434,10 +545,14 @@
             </h2>
             <div class="text-gray-300 leading-relaxed text-base md:text-lg space-y-4">
                 <p>
-                    I build backend services primarily with Python, using Django, Django REST Framework, and FastAPI. My current focus is on <strong class="text-indigo-300">service-oriented systems, asynchronous workflows, service communication, and production reliability</strong>.
+                    I build backend services primarily with Python, using Django, Django REST Framework, and FastAPI. My
+                    current focus is on <strong class="text-indigo-300">service-oriented systems, asynchronous
+                        workflows, service communication, and production reliability</strong>.
                 </p>
                 <p>
-                    I look beyond whether an endpoint works: I care about how services behave under load, how failures are handled, how data moves through a system, and whether the code remains understandable as the system grows.
+                    I look beyond whether an endpoint works: I care about how services behave under load, how failures
+                    are handled, how data moves through a system, and whether the code remains understandable as the
+                    system grows.
                 </p>
             </div>
         </div>
@@ -543,7 +658,8 @@
                 <div class="flex flex-wrap gap-2">
                     <span class="skill-tag px-3 py-1.5 rounded-lg text-sm">Go · In Progress</span>
                 </div>
-                <p class="text-gray-400 text-sm mt-3">Exploring Go with a focus on backend development and service engineering.</p>
+                <p class="text-gray-400 text-sm mt-3">Exploring Go with a focus on backend development and service
+                    engineering.</p>
             </div>
 
             <!-- Testing & Performance -->
@@ -616,20 +732,26 @@
         </h2>
 
         <div class="space-y-6">
-            <!-- Hootam -->
+            <!-- Dornica -->
             <div class="glass p-6 md:p-8 rounded-2xl border border-gray-800 glass-hover">
                 <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2 mb-4">
                     <div>
-                        <h3 class="text-xl md:text-2xl font-bold text-white">Hootam</h3>
+                        <h3 class="text-xl md:text-2xl font-bold text-white">Dornica</h3>
                         <p class="text-indigo-400 font-medium mt-1">Backend Developer</p>
                     </div>
                 </div>
-                <p class="text-gray-300 mb-4 italic">Backend work on an enterprise Smart HR platform.</p>
+
+                <p class="text-gray-300 mb-4 italic">
+                    Contributing to backend development of AI-powered platforms and distributed services.
+                </p>
+
                 <ul class="exp-list space-y-2">
-                    <li>Built versioned REST APIs with Django REST Framework for core HR workflows and external service integrations.</li>
-                    <li>Implemented JWT authentication and role-based access control, with clear permissions for different organizational roles.</li>
-                    <li>Used Redis caching and Celery background jobs to keep request handling responsive during time-consuming operations.</li>
-                    <li>Added automated tests around authentication, authorization, and API behavior to make changes safer to ship.</li>
+                    <li>Developing and maintaining backend services using FastAPI, SQLAlchemy, and PostgreSQL.</li>
+                    <li>Working with inter-service communication and integrations using REST APIs and gRPC.</li>
+                    <li>Building and maintaining asynchronous workflows with Celery and Redis.</li>
+                    <li>Improving service observability through structured logging, OpenTelemetry, and OpenObserve.</li>
+                    <li>Investigating production issues across APIs, background workers, databases, and service
+                        communication.</li>
                 </ul>
             </div>
 
@@ -643,9 +765,12 @@
                 </div>
                 <p class="text-gray-300 mb-4 italic">Backend and data engineering for a product management platform.</p>
                 <ul class="exp-list space-y-2">
-                    <li>Maintained product models covering roughly 250 products and their size, color, material, and category variations.</li>
-                    <li>Improved PostgreSQL data access with indexing and ORM query optimization, including bulk-update workflows.</li>
-                    <li>Added product aliases and synonym handling to improve consistency and make product search more useful.</li>
+                    <li>Maintained product models covering roughly 250 products and their size, color, material, and
+                        category variations.</li>
+                    <li>Improved PostgreSQL data access with indexing and ORM query optimization, including bulk-update
+                        workflows.</li>
+                    <li>Added product aliases and synonym handling to improve consistency and make product search more
+                        useful.</li>
                 </ul>
             </div>
 
@@ -657,11 +782,15 @@
                         <p class="text-indigo-400 font-medium mt-1">Lead Backend Developer</p>
                     </div>
                 </div>
-                <p class="text-gray-300 mb-4 italic">Backend development across AI-assisted education and real-estate products, including a backend lead role.</p>
+                <p class="text-gray-300 mb-4 italic">Backend development across AI-assisted education and real-estate
+                    products, including a backend lead role.</p>
                 <ul class="exp-list space-y-2">
-                    <li>Led backend development for an online education platform, shaping core services, role permissions, and workflows for students, instructors, and support teams.</li>
-                    <li>Built backend capabilities for an AI-assisted real-estate platform, covering property management, image and map analysis integrations, and Persian voice-based search.</li>
-                    <li>Worked across business logic, access control, and integrations to keep the platform workflows consistent for different user roles.</li>
+                    <li>Led backend development for an online education platform, shaping core services, role
+                        permissions, and workflows for students, instructors, and support teams.</li>
+                    <li>Built backend capabilities for an AI-assisted real-estate platform, covering property
+                        management, image and map analysis integrations, and Persian voice-based search.</li>
+                    <li>Worked across business logic, access control, and integrations to keep the platform workflows
+                        consistent for different user roles.</li>
                 </ul>
             </div>
 
@@ -673,12 +802,17 @@
                         <p class="text-indigo-400 font-medium mt-1">Technical Consultant & API/Database Team Lead</p>
                     </div>
                 </div>
-                <p class="text-gray-300 mb-4 italic">Backend, database, and automation work for a B2B construction and industrial products platform.</p>
+                <p class="text-gray-300 mb-4 italic">Backend, database, and automation work for a B2B construction and
+                    industrial products platform.</p>
                 <ul class="exp-list space-y-2">
-                    <li>Worked with a PostgreSQL catalog of 10,000+ products, improving data consistency across naming, brands, languages, and measurement formats.</li>
-                    <li>Improved product discovery through indexing, normalized attributes, structured metadata, and query preprocessing.</li>
-                    <li>Built n8n workflows and messaging-bot integrations across Bale and Rubika for product search and customer communication.</li>
-                    <li>Developed automated price-processing and reporting workflows to support catalog maintenance and operational visibility.</li>
+                    <li>Worked with a PostgreSQL catalog of 10,000+ products, improving data consistency across naming,
+                        brands, languages, and measurement formats.</li>
+                    <li>Improved product discovery through indexing, normalized attributes, structured metadata, and
+                        query preprocessing.</li>
+                    <li>Built n8n workflows and messaging-bot integrations across Bale and Rubika for product search and
+                        customer communication.</li>
+                    <li>Developed automated price-processing and reporting workflows to support catalog maintenance and
+                        operational visibility.</li>
                 </ul>
             </div>
         </div>
@@ -701,17 +835,20 @@
                             <div class="swiper-wrapper">
                                 <div class="swiper-slide">
                                     <a href="assets/images/fastapi-auth.png" class="glightbox" data-gallery="project1">
-                                        <img src="assets/images/fastapi-auth.png" alt="FastAPI Authentication Project Screenshot 1" loading="lazy">
+                                        <img src="assets/images/fastapi-auth.png"
+                                            alt="FastAPI Authentication Project Screenshot 1" loading="lazy">
                                     </a>
                                 </div>
                                 <div class="swiper-slide">
                                     <a href="assets/images/02-register.png" class="glightbox" data-gallery="project1">
-                                        <img src="assets/images/02-register.png" alt="FastAPI Authentication Project Screenshot 2" loading="lazy">
+                                        <img src="assets/images/02-register.png"
+                                            alt="FastAPI Authentication Project Screenshot 2" loading="lazy">
                                     </a>
                                 </div>
                                 <div class="swiper-slide">
                                     <a href="assets/images/03-login.png" class="glightbox" data-gallery="project1">
-                                        <img src="assets/images/03-login.png" alt="FastAPI Authentication Project Screenshot 3" loading="lazy">
+                                        <img src="assets/images/03-login.png"
+                                            alt="FastAPI Authentication Project Screenshot 3" loading="lazy">
                                     </a>
                                 </div>
                             </div>
@@ -721,15 +858,20 @@
                         </div>
                     </div>
                     <div class="md:w-3/5">
-                        <h3 class="text-xl md:text-2xl font-bold text-white mb-2"><i class="fas fa-shield-alt text-indigo-400 mr-2"></i> FastAPI Authentication</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed mb-4">A security-focused FastAPI authentication project covering JWT, RBAC, session management, HttpOnly cookies, token rotation, and device fingerprinting. <strong class="text-indigo-300">106 tests passing.</strong></p>
+                        <h3 class="text-xl md:text-2xl font-bold text-white mb-2"><i
+                                class="fas fa-shield-alt text-indigo-400 mr-2"></i> FastAPI Authentication</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-4">A security-focused FastAPI authentication
+                            project covering JWT, RBAC, session management, HttpOnly cookies, token rotation, and device
+                            fingerprinting. <strong class="text-indigo-300">106 tests passing.</strong></p>
                         <div class="flex flex-wrap gap-2 mb-4">
                             <span class="skill-tag px-3 py-1 rounded-full text-xs">FastAPI</span>
                             <span class="skill-tag px-3 py-1 rounded-full text-xs">Pydantic</span>
                             <span class="skill-tag px-3 py-1 rounded-full text-xs">SQLAlchemy</span>
                             <span class="skill-tag px-3 py-1 rounded-full text-xs">PostgreSQL</span>
                         </div>
-                        <a href="https://github.com/moeinrezai/FastAPI-Authentication" target="_blank" rel="noopener noreferrer" class="inline-block text-indigo-400 hover:text-indigo-300 border border-indigo-400/30 px-5 py-2 rounded-xl text-sm transition hover:bg-indigo-500/10">
+                        <a href="https://github.com/moeinrezai/FastAPI-Authentication" target="_blank"
+                            rel="noopener noreferrer"
+                            class="inline-block text-indigo-400 hover:text-indigo-300 border border-indigo-400/30 px-5 py-2 rounded-xl text-sm transition hover:bg-indigo-500/10">
                             <i class="fab fa-github"></i> View Repo
                         </a>
                     </div>
@@ -744,17 +886,20 @@
                             <div class="swiper-wrapper">
                                 <div class="swiper-slide">
                                     <a href="assets/images/1.png" class="glightbox" data-gallery="project2">
-                                        <img src="assets/images/1.png" alt="DRF JWT Authentication Project Screenshot 1" loading="lazy">
+                                        <img src="assets/images/1.png" alt="DRF JWT Authentication Project Screenshot 1"
+                                            loading="lazy">
                                     </a>
                                 </div>
                                 <div class="swiper-slide">
                                     <a href="assets/images/2.png" class="glightbox" data-gallery="project2">
-                                        <img src="assets/images/2.png" alt="DRF JWT Authentication Project Screenshot 2" loading="lazy">
+                                        <img src="assets/images/2.png" alt="DRF JWT Authentication Project Screenshot 2"
+                                            loading="lazy">
                                     </a>
                                 </div>
                                 <div class="swiper-slide">
                                     <a href="assets/images/3.png" class="glightbox" data-gallery="project2">
-                                        <img src="assets/images/3.png" alt="DRF JWT Authentication Project Screenshot 3" loading="lazy">
+                                        <img src="assets/images/3.png" alt="DRF JWT Authentication Project Screenshot 3"
+                                            loading="lazy">
                                     </a>
                                 </div>
                             </div>
@@ -764,15 +909,21 @@
                         </div>
                     </div>
                     <div class="md:w-3/5">
-                        <h3 class="text-xl md:text-2xl font-bold text-white mb-2"><i class="fas fa-key text-yellow-400 mr-2"></i> DRF Authentication JWT</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed mb-4">A modular JWT authentication implementation for Django REST Framework, with registration, login, token refresh, blacklist handling, and customizable permissions. The project emphasizes atomic operations and clear API boundaries.</p>
+                        <h3 class="text-xl md:text-2xl font-bold text-white mb-2"><i
+                                class="fas fa-key text-yellow-400 mr-2"></i> DRF Authentication JWT</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-4">A modular JWT authentication
+                            implementation for Django REST Framework, with registration, login, token refresh, blacklist
+                            handling, and customizable permissions. The project emphasizes atomic operations and clear
+                            API boundaries.</p>
                         <div class="flex flex-wrap gap-2 mb-4">
                             <span class="skill-tag px-3 py-1 rounded-full text-xs">Django</span>
                             <span class="skill-tag px-3 py-1 rounded-full text-xs">DRF</span>
                             <span class="skill-tag px-3 py-1 rounded-full text-xs">JWT</span>
                             <span class="skill-tag px-3 py-1 rounded-full text-xs">PostgreSQL</span>
                         </div>
-                        <a href="https://github.com/moeinrezai/drf-authentication-jwt" target="_blank" rel="noopener noreferrer" class="inline-block text-indigo-400 hover:text-indigo-300 border border-indigo-400/30 px-5 py-2 rounded-xl text-sm transition hover:bg-indigo-500/10">
+                        <a href="https://github.com/moeinrezai/drf-authentication-jwt" target="_blank"
+                            rel="noopener noreferrer"
+                            class="inline-block text-indigo-400 hover:text-indigo-300 border border-indigo-400/30 px-5 py-2 rounded-xl text-sm transition hover:bg-indigo-500/10">
                             <i class="fab fa-github"></i> View Repo
                         </a>
                     </div>
@@ -786,18 +937,23 @@
                         <div class="swiper secure-swiper">
                             <div class="swiper-wrapper">
                                 <div class="swiper-slide">
-                                    <a href="assets/images/01_otp_request.png" class="glightbox" data-gallery="project3">
-                                        <img src="assets/images/01_otp_request.png" alt="Django Secure Auth Project Screenshot 1" loading="lazy">
+                                    <a href="assets/images/01_otp_request.png" class="glightbox"
+                                        data-gallery="project3">
+                                        <img src="assets/images/01_otp_request.png"
+                                            alt="Django Secure Auth Project Screenshot 1" loading="lazy">
                                     </a>
                                 </div>
                                 <div class="swiper-slide">
                                     <a href="assets/images/02_otp_verify.png" class="glightbox" data-gallery="project3">
-                                        <img src="assets/images/02_otp_verify.png" alt="Django Secure Auth Project Screenshot 2" loading="lazy">
+                                        <img src="assets/images/02_otp_verify.png"
+                                            alt="Django Secure Auth Project Screenshot 2" loading="lazy">
                                     </a>
                                 </div>
                                 <div class="swiper-slide">
-                                    <a href="assets/images/03_token_refresh.png" class="glightbox" data-gallery="project3">
-                                        <img src="assets/images/03_token_refresh.png" alt="Django Secure Auth Project Screenshot 3" loading="lazy">
+                                    <a href="assets/images/03_token_refresh.png" class="glightbox"
+                                        data-gallery="project3">
+                                        <img src="assets/images/03_token_refresh.png"
+                                            alt="Django Secure Auth Project Screenshot 3" loading="lazy">
                                     </a>
                                 </div>
                             </div>
@@ -807,15 +963,20 @@
                         </div>
                     </div>
                     <div class="md:w-3/5">
-                        <h3 class="text-xl md:text-2xl font-bold text-white mb-2"><i class="fas fa-lock text-green-400 mr-2"></i> Django Secure Auth</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed mb-4">A Django REST Framework authentication project focused on token lifecycle security, refresh-token reuse detection, phone OTP, Redis rate limiting, session tracking, RBAC, and audit logging.</p>
+                        <h3 class="text-xl md:text-2xl font-bold text-white mb-2"><i
+                                class="fas fa-lock text-green-400 mr-2"></i> Django Secure Auth</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-4">A Django REST Framework authentication
+                            project focused on token lifecycle security, refresh-token reuse detection, phone OTP, Redis
+                            rate limiting, session tracking, RBAC, and audit logging.</p>
                         <div class="flex flex-wrap gap-2 mb-4">
                             <span class="skill-tag px-3 py-1 rounded-full text-xs">Django</span>
                             <span class="skill-tag px-3 py-1 rounded-full text-xs">DRF</span>
                             <span class="skill-tag px-3 py-1 rounded-full text-xs">Redis</span>
                             <span class="skill-tag px-3 py-1 rounded-full text-xs">OTP</span>
                         </div>
-                        <a href="https://github.com/moeinrezai/django-secure-auth" target="_blank" rel="noopener noreferrer" class="inline-block text-indigo-400 hover:text-indigo-300 border border-indigo-400/30 px-5 py-2 rounded-xl text-sm transition hover:bg-indigo-500/10">
+                        <a href="https://github.com/moeinrezai/django-secure-auth" target="_blank"
+                            rel="noopener noreferrer"
+                            class="inline-block text-indigo-400 hover:text-indigo-300 border border-indigo-400/30 px-5 py-2 rounded-xl text-sm transition hover:bg-indigo-500/10">
                             <i class="fab fa-github"></i> View Repo
                         </a>
                     </div>
@@ -831,28 +992,38 @@
                             <div class="swiper ai-gateway-swiper">
                                 <div class="swiper-wrapper">
                                     <div class="swiper-slide">
-                                        <a href="assets/images/docs/screenshots/swagger_ui/chat_api_post.png" class="glightbox" data-gallery="project4-swagger">
-                                            <img src="assets/images/docs/screenshots/swagger_ui/chat_api_post.png" alt="AI Gateway Swagger UI - Chat API endpoint" loading="lazy">
+                                        <a href="assets/images/docs/screenshots/swagger_ui/chat_api_post.png"
+                                            class="glightbox" data-gallery="project4-swagger">
+                                            <img src="assets/images/docs/screenshots/swagger_ui/chat_api_post.png"
+                                                alt="AI Gateway Swagger UI - Chat API endpoint" loading="lazy">
                                         </a>
                                     </div>
                                     <div class="swiper-slide">
-                                        <a href="assets/images/docs/screenshots/swagger_ui/chat_api_post_result.png" class="glightbox" data-gallery="project4-swagger">
-                                            <img src="assets/images/docs/screenshots/swagger_ui/chat_api_post_result.png" alt="AI Gateway Swagger UI - Chat API response" loading="lazy">
+                                        <a href="assets/images/docs/screenshots/swagger_ui/chat_api_post_result.png"
+                                            class="glightbox" data-gallery="project4-swagger">
+                                            <img src="assets/images/docs/screenshots/swagger_ui/chat_api_post_result.png"
+                                                alt="AI Gateway Swagger UI - Chat API response" loading="lazy">
                                         </a>
                                     </div>
                                     <div class="swiper-slide">
-                                        <a href="assets/images/docs/screenshots/swagger_ui/get_my_profile.png" class="glightbox" data-gallery="project4-swagger">
-                                            <img src="assets/images/docs/screenshots/swagger_ui/get_my_profile.png" alt="AI Gateway Swagger UI - Get my profile endpoint" loading="lazy">
+                                        <a href="assets/images/docs/screenshots/swagger_ui/get_my_profile.png"
+                                            class="glightbox" data-gallery="project4-swagger">
+                                            <img src="assets/images/docs/screenshots/swagger_ui/get_my_profile.png"
+                                                alt="AI Gateway Swagger UI - Get my profile endpoint" loading="lazy">
                                         </a>
                                     </div>
                                     <div class="swiper-slide">
-                                        <a href="assets/images/docs/screenshots/swagger_ui/get_sessions.png" class="glightbox" data-gallery="project4-swagger">
-                                            <img src="assets/images/docs/screenshots/swagger_ui/get_sessions.png" alt="AI Gateway Swagger UI - Get sessions endpoint" loading="lazy">
+                                        <a href="assets/images/docs/screenshots/swagger_ui/get_sessions.png"
+                                            class="glightbox" data-gallery="project4-swagger">
+                                            <img src="assets/images/docs/screenshots/swagger_ui/get_sessions.png"
+                                                alt="AI Gateway Swagger UI - Get sessions endpoint" loading="lazy">
                                         </a>
                                     </div>
                                     <div class="swiper-slide">
-                                        <a href="assets/images/docs/screenshots/swagger_ui/login.png" class="glightbox" data-gallery="project4-swagger">
-                                            <img src="assets/images/docs/screenshots/swagger_ui/login.png" alt="AI Gateway Swagger UI - Login endpoint" loading="lazy">
+                                        <a href="assets/images/docs/screenshots/swagger_ui/login.png" class="glightbox"
+                                            data-gallery="project4-swagger">
+                                            <img src="assets/images/docs/screenshots/swagger_ui/login.png"
+                                                alt="AI Gateway Swagger UI - Login endpoint" loading="lazy">
                                         </a>
                                     </div>
                                 </div>
@@ -868,48 +1039,66 @@
                             <div class="swiper ai-gateway-swiper">
                                 <div class="swiper-wrapper">
                                     <div class="swiper-slide">
-                                        <a href="assets/images/docs/screenshots/postman/chat_post.png" class="glightbox" data-gallery="project4-postman">
-                                            <img src="assets/images/docs/screenshots/postman/chat_post.png" alt="AI Gateway Postman - Chat request" loading="lazy">
+                                        <a href="assets/images/docs/screenshots/postman/chat_post.png" class="glightbox"
+                                            data-gallery="project4-postman">
+                                            <img src="assets/images/docs/screenshots/postman/chat_post.png"
+                                                alt="AI Gateway Postman - Chat request" loading="lazy">
                                         </a>
                                     </div>
                                     <div class="swiper-slide">
-                                        <a href="assets/images/docs/screenshots/postman/delete_session_id.png" class="glightbox" data-gallery="project4-postman">
-                                            <img src="assets/images/docs/screenshots/postman/delete_session_id.png" alt="AI Gateway Postman - Delete session by ID" loading="lazy">
+                                        <a href="assets/images/docs/screenshots/postman/delete_session_id.png"
+                                            class="glightbox" data-gallery="project4-postman">
+                                            <img src="assets/images/docs/screenshots/postman/delete_session_id.png"
+                                                alt="AI Gateway Postman - Delete session by ID" loading="lazy">
                                         </a>
                                     </div>
                                     <div class="swiper-slide">
-                                        <a href="assets/images/docs/screenshots/postman/login.png" class="glightbox" data-gallery="project4-postman">
-                                            <img src="assets/images/docs/screenshots/postman/login.png" alt="AI Gateway Postman - Login request" loading="lazy">
+                                        <a href="assets/images/docs/screenshots/postman/login.png" class="glightbox"
+                                            data-gallery="project4-postman">
+                                            <img src="assets/images/docs/screenshots/postman/login.png"
+                                                alt="AI Gateway Postman - Login request" loading="lazy">
                                         </a>
                                     </div>
                                     <div class="swiper-slide">
-                                        <a href="assets/images/docs/screenshots/postman/refresh_token.png" class="glightbox" data-gallery="project4-postman">
-                                            <img src="assets/images/docs/screenshots/postman/refresh_token.png" alt="AI Gateway Postman - Refresh token request" loading="lazy">
+                                        <a href="assets/images/docs/screenshots/postman/refresh_token.png"
+                                            class="glightbox" data-gallery="project4-postman">
+                                            <img src="assets/images/docs/screenshots/postman/refresh_token.png"
+                                                alt="AI Gateway Postman - Refresh token request" loading="lazy">
                                         </a>
                                     </div>
                                     <div class="swiper-slide">
-                                        <a href="assets/images/docs/screenshots/postman/Register.png" class="glightbox" data-gallery="project4-postman">
-                                            <img src="assets/images/docs/screenshots/postman/Register.png" alt="AI Gateway Postman - User registration request" loading="lazy">
+                                        <a href="assets/images/docs/screenshots/postman/Register.png" class="glightbox"
+                                            data-gallery="project4-postman">
+                                            <img src="assets/images/docs/screenshots/postman/Register.png"
+                                                alt="AI Gateway Postman - User registration request" loading="lazy">
                                         </a>
                                     </div>
                                     <div class="swiper-slide">
-                                        <a href="assets/images/docs/screenshots/postman/sessions.png" class="glightbox" data-gallery="project4-postman">
-                                            <img src="assets/images/docs/screenshots/postman/sessions.png" alt="AI Gateway Postman - Sessions request" loading="lazy">
+                                        <a href="assets/images/docs/screenshots/postman/sessions.png" class="glightbox"
+                                            data-gallery="project4-postman">
+                                            <img src="assets/images/docs/screenshots/postman/sessions.png"
+                                                alt="AI Gateway Postman - Sessions request" loading="lazy">
                                         </a>
                                     </div>
                                     <div class="swiper-slide">
-                                        <a href="assets/images/docs/screenshots/postman/users_me.png" class="glightbox" data-gallery="project4-postman">
-                                            <img src="assets/images/docs/screenshots/postman/users_me.png" alt="AI Gateway Postman - Current user request" loading="lazy">
+                                        <a href="assets/images/docs/screenshots/postman/users_me.png" class="glightbox"
+                                            data-gallery="project4-postman">
+                                            <img src="assets/images/docs/screenshots/postman/users_me.png"
+                                                alt="AI Gateway Postman - Current user request" loading="lazy">
                                         </a>
                                     </div>
                                     <div class="swiper-slide">
-                                        <a href="assets/images/docs/screenshots/postman/users_me_cookies.png" class="glightbox" data-gallery="project4-postman">
-                                            <img src="assets/images/docs/screenshots/postman/users_me_cookies.png" alt="AI Gateway Postman - Current user using cookies" loading="lazy">
+                                        <a href="assets/images/docs/screenshots/postman/users_me_cookies.png"
+                                            class="glightbox" data-gallery="project4-postman">
+                                            <img src="assets/images/docs/screenshots/postman/users_me_cookies.png"
+                                                alt="AI Gateway Postman - Current user using cookies" loading="lazy">
                                         </a>
                                     </div>
                                     <div class="swiper-slide">
-                                        <a href="assets/images/docs/screenshots/postman/users_me_headers.png" class="glightbox" data-gallery="project4-postman">
-                                            <img src="assets/images/docs/screenshots/postman/users_me_headers.png" alt="AI Gateway Postman - Current user using headers" loading="lazy">
+                                        <a href="assets/images/docs/screenshots/postman/users_me_headers.png"
+                                            class="glightbox" data-gallery="project4-postman">
+                                            <img src="assets/images/docs/screenshots/postman/users_me_headers.png"
+                                                alt="AI Gateway Postman - Current user using headers" loading="lazy">
                                         </a>
                                     </div>
                                 </div>
@@ -921,8 +1110,14 @@
                     </div>
 
                     <div class="md:w-3/5">
-                        <h3 class="text-xl md:text-2xl font-bold text-white mb-2"><i class="fas fa-network-wired text-indigo-400 mr-2"></i> FastAPI AI Gateway</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed mb-4">Built with <strong class="text-indigo-300">FastAPI</strong> and <strong class="text-indigo-300">uv</strong>, this project brings together JWT authentication, session management, Redis-backed caching, and rate limiting. It exposes API workflows for AI chat and user management, with Swagger UI documentation and Postman collections for validation.</p>
+                        <h3 class="text-xl md:text-2xl font-bold text-white mb-2"><i
+                                class="fas fa-network-wired text-indigo-400 mr-2"></i> FastAPI AI Gateway</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-4">Built with <strong
+                                class="text-indigo-300">FastAPI</strong> and <strong
+                                class="text-indigo-300">uv</strong>, this project brings together JWT authentication,
+                            session management, Redis-backed caching, and rate limiting. It exposes API workflows for AI
+                            chat and user management, with Swagger UI documentation and Postman collections for
+                            validation.</p>
                         <div class="flex flex-wrap gap-2 mb-4">
                             <span class="skill-tag px-3 py-1 rounded-full text-xs">Python</span>
                             <span class="skill-tag px-3 py-1 rounded-full text-xs">FastAPI</span>
@@ -930,7 +1125,8 @@
                             <span class="skill-tag px-3 py-1 rounded-full text-xs">Swagger / OpenAPI</span>
                             <span class="skill-tag px-3 py-1 rounded-full text-xs">Postman</span>
                         </div>
-                        <a href="https://github.com/moeinrezai/ai-gateway" target="_blank" rel="noopener noreferrer" class="inline-block text-indigo-400 hover:text-indigo-300 border border-indigo-400/30 px-5 py-2 rounded-xl text-sm transition hover:bg-indigo-500/10">
+                        <a href="https://github.com/moeinrezai/ai-gateway" target="_blank" rel="noopener noreferrer"
+                            class="inline-block text-indigo-400 hover:text-indigo-300 border border-indigo-400/30 px-5 py-2 rounded-xl text-sm transition hover:bg-indigo-500/10">
                             <i class="fab fa-github"></i> View Repo
                         </a>
                     </div>
@@ -961,7 +1157,8 @@
                         <span class="inline-block w-2 h-2 bg-indigo-400 rounded-full mt-2"></span>
                         <div>
                             <span class="font-semibold text-white">English</span>
-                            <span class="text-gray-400 block text-sm">Advanced reading/writing, Intermediate listening, Basic speaking (actively improving)</span>
+                            <span class="text-gray-400 block text-sm">Advanced reading/writing, Intermediate listening,
+                                Basic speaking (actively improving)</span>
                         </div>
                     </li>
                 </ul>
@@ -987,8 +1184,10 @@
     <!-- FOOTER                                                       -->
     <!-- ============================================================ -->
     <footer class="container py-12 text-center text-gray-500 text-sm border-t border-gray-800 mt-10">
-        <p class="mb-2">Built with <i class="fas fa-heart text-red-500"></i> by <strong class="text-white">Moein Rezaie</strong></p>
-        <p class="text-xs">Building thoughtfully. Learning continuously. Improving systems through real-world engineering.</p>
+        <p class="mb-2">Built with <i class="fas fa-heart text-red-500"></i> by <strong class="text-white">Moein
+                Rezaie</strong></p>
+        <p class="text-xs">Building thoughtfully. Learning continuously. Improving systems through real-world
+            engineering.</p>
     </footer>
 
     <!-- ============================================================ -->
@@ -1003,9 +1202,9 @@
             if (typeof Swiper === 'function') {
                 document.querySelectorAll('.swiper').forEach((element) => {
                     const pagination = element.querySelector('.swiper-pagination');
-                const nextButton = element.querySelector('.swiper-button-next');
-                const previousButton = element.querySelector('.swiper-button-prev');
-                const slideCount = element.querySelectorAll('.swiper-slide').length;
+                    const nextButton = element.querySelector('.swiper-button-next');
+                    const previousButton = element.querySelector('.swiper-button-prev');
+                    const slideCount = element.querySelectorAll('.swiper-slide').length;
 
                     new Swiper(element, {
                         slidesPerView: 1,
@@ -1147,4 +1346,5 @@
         });
     </script>
 </body>
+
 </html>
