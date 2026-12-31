@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <!-- ====== PRIMARY SEO META TAGS ====== -->
-    <title>Moein Rezaie (معین رضایی) | Python Backend Developer</title>
-    <meta name="description" content="Moein Rezaie (معین رضایی) - Professional Python Backend Developer specializing in Django, DRF, FastAPI, PostgreSQL, and scalable system architecture. برنامه‌نویس بک‌اند پایتون، متخصص جنگو، فست‌ای‌پی‌آی و طراحی سیستم‌های مقیاس‌پذیر.">
-    <meta name="keywords" content="Moein Rezaie, معین رضایی, Python Backend Developer, برنامه نویس پایتون, Django Developer, FastAPI, DRF, PostgreSQL, Backend Engineer, مازندران, Mazandaran, REST API, Software Engineer">
+    <title>Moein Rezaie (معین رضایی) | Backend Software Engineer</title>
+    <meta name="description" content="Moein Rezaie (معین رضایی) is a Backend Software Engineer working with Python, Django, FastAPI, distributed services, microservices, and production backend systems.">
+    <meta name="keywords" content="Moein Rezaie, معین رضایی, Backend Software Engineer, Python, Django, Django REST Framework, FastAPI, Distributed Systems, Microservices, PostgreSQL, gRPC, Observability, Mazandaran">
     <meta name="author" content="Moein Rezaie">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
     
@@ -21,8 +21,8 @@
     <!-- ====== OPEN GRAPH (LinkedIn, Facebook, Telegram) ====== -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://moeinrezai.github.io/">
-    <meta property="og:title" content="Moein Rezaie (معین رضایی) | Python Backend Developer">
-    <meta property="og:description" content="Professional Python Backend Developer specializing in Django, DRF, FastAPI, PostgreSQL, and scalable system architecture.">
+    <meta property="og:title" content="Moein Rezaie (معین رضایی) | Backend Software Engineer">
+    <meta property="og:description" content="Backend Software Engineer working with Python, Django, FastAPI, distributed services, microservices, and production backend systems.">
     <meta property="og:image" content="https://moeinrezai.github.io/assets/images/my-pic.png">
     <meta property="og:locale" content="en_US">
     <meta property="og:locale:alternate" content="fa_IR">
@@ -30,8 +30,8 @@
     <!-- ====== TWITTER CARD ====== -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://moeinrezai.github.io/">
-    <meta name="twitter:title" content="Moein Rezaie (معین رضایی) | Python Backend Developer">
-    <meta name="twitter:description" content="Professional Python Backend Developer specializing in Django, DRF, FastAPI, PostgreSQL, and scalable system architecture.">
+    <meta name="twitter:title" content="Moein Rezaie (معین رضایی) | Backend Software Engineer">
+    <meta name="twitter:description" content="Backend Software Engineer working with Python, Django, FastAPI, distributed services, microservices, and production backend systems.">
     <meta name="twitter:image" content="https://moeinrezai.github.io/assets/images/my-pic.png">
 
     <!-- ====== SCHEMA.ORG JSON-LD (حیاتی‌ترین بخش سئو برای اشخاص) ====== -->
@@ -41,8 +41,8 @@
       "@type": "Person",
       "name": "Moein Rezaie",
       "alternateName": "معین رضایی",
-      "jobTitle": "Python Backend Developer",
-      "description": "Professional Python Backend Developer specializing in Django, DRF, FastAPI, PostgreSQL, and scalable system architecture.",
+      "jobTitle": "Backend Software Engineer",
+      "description": "Backend Software Engineer working with Python, Django, FastAPI, distributed services, microservices, and production backend systems.",
       "url": "https://moeinrezai.github.io/",
       "image": "https://moeinrezai.github.io/assets/images/my-pic.png",
       "email": "mailto:moeinrezaie516@gmail.com",
@@ -66,6 +66,10 @@
         "Redis",
         "Docker",
         "System Architecture",
+        "Distributed Systems",
+        "Microservices",
+        "gRPC",
+        "Observability",
         "API Design"
       ]
     }
@@ -293,6 +297,23 @@
         }
         .section-title i { color: #818cf8; }
 
+        /* ====== ACCESSIBILITY & MOTION ====== */
+        a:focus-visible,
+        button:focus-visible {
+            outline: 2px solid #a5b4fc;
+            outline-offset: 4px;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+                scroll-behavior: auto !important;
+            }
+        }
+
         /* ====== NAV DOTS ====== */
         .nav-dot {
             position: fixed;
@@ -330,7 +351,7 @@
     </nav>
 
     <!-- Scroll to Top Button -->
-    <button id="scrollToTop" class="fixed bottom-8 right-8 bg-indigo-600 text-white w-12 h-12 rounded-full shadow-lg shadow-indigo-500/30 hover:bg-indigo-700 z-50 flex items-center justify-center text-lg">
+    <button id="scrollToTop" type="button" aria-label="Scroll to top" class="fixed bottom-8 right-8 bg-indigo-600 text-white w-12 h-12 rounded-full shadow-lg shadow-indigo-500/30 hover:bg-indigo-700 z-50 flex items-center justify-center text-lg">
         <i class="fas fa-arrow-up"></i>
     </button>
 
@@ -343,7 +364,7 @@
             <!-- Avatar - Right Side on Desktop -->
             <div class="flex-shrink-0 flex flex-col items-center gap-5">
                 <div class="profile-img-wrapper">
-                    <img src="assets/images/my-pic.png" alt="Moein Rezaie - Python Backend Developer" class="profile-img">
+                    <img src="assets/images/my-pic.png" alt="Moein Rezaie - Backend Software Engineer" class="profile-img">
                 </div>
                 
                 <!-- GitHub Stats -->
@@ -360,13 +381,13 @@
             <!-- Info - Left Side on Desktop -->
             <div class="flex-1 text-center md:text-left">
                 <div class="inline-block px-3 py-1 bg-indigo-500/10 border border-indigo-500/30 rounded-full text-xs text-indigo-300 font-semibold uppercase tracking-wider mb-4">
-                    Backend Developer · Python Expert
+                    BACKEND SOFTWARE ENGINEER · DISTRIBUTED SYSTEMS
                 </div>
                 
                 <h1 class="text-4xl md:text-6xl font-black text-white tracking-tight mb-3">Moein Rezaie</h1>
                 
                 <!-- Typing Animation -->
-                <p class="text-xl md:text-2xl text-indigo-400 font-medium h-9">
+                <p class="text-xl md:text-2xl text-indigo-400 font-medium h-9" aria-live="off">
                     <span id="typing-text"></span><span class="animate-pulse text-indigo-300">|</span>
                 </p>
 
@@ -409,17 +430,14 @@
     <section class="container py-10">
         <div class="glass p-8 rounded-2xl border border-gray-800">
             <h2 class="section-title">
-                <i class="fas fa-user-tie"></i> Professional Summary
+                <i class="fas fa-user-tie"></i> About My Work
             </h2>
             <div class="text-gray-300 leading-relaxed text-base md:text-lg space-y-4">
                 <p>
-                    Python Backend Developer with hands-on experience building backend systems.
-                    Focused on developing software with <strong class="text-indigo-300">clean structure, security, maintainability, and scalability</strong>, while continuously learning and keeping my technical knowledge up to date.
+                    I build backend services primarily with Python, using Django, Django REST Framework, and FastAPI. My current focus is on <strong class="text-indigo-300">service-oriented systems, asynchronous workflows, service communication, and production reliability</strong>.
                 </p>
                 <p>
-                    I may not always have complete knowledge or an immediate answer to every problem, but
-                    when I encounter a knowledge gap or weakness, I take responsibility, learn what is
-                    needed, and work to improve both myself and the final solution. I consider <strong class="text-indigo-300">accountability, quality, and continuous growth</strong> essential parts of being a professional software engineer.
+                    I look beyond whether an endpoint works: I care about how services behave under load, how failures are handled, how data moves through a system, and whether the code remains understandable as the system grows.
                 </p>
             </div>
         </div>
@@ -430,7 +448,7 @@
     <!-- ============================================================ -->
     <section id="skills" class="container py-10">
         <h2 class="section-title">
-            <i class="fas fa-cogs"></i> Technical Skills
+            <i class="fas fa-cogs"></i> Engineering Focus & Tools
         </h2>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
@@ -448,6 +466,8 @@
                     <span class="skill-tag px-3 py-1.5 rounded-lg text-sm">REST API Design</span>
                     <span class="skill-tag px-3 py-1.5 rounded-lg text-sm">API Versioning</span>
                     <span class="skill-tag px-3 py-1.5 rounded-lg text-sm">Business Logic</span>
+                    <span class="skill-tag px-3 py-1.5 rounded-lg text-sm">Microservices</span>
+                    <span class="skill-tag px-3 py-1.5 rounded-lg text-sm">Service Design</span>
                 </div>
             </div>
 
@@ -465,6 +485,7 @@
                     <span class="skill-tag px-3 py-1.5 rounded-lg text-sm">Indexing</span>
                     <span class="skill-tag px-3 py-1.5 rounded-lg text-sm">Data Modeling</span>
                     <span class="skill-tag px-3 py-1.5 rounded-lg text-sm">Data Normalization</span>
+                    <span class="skill-tag px-3 py-1.5 rounded-lg text-sm">SQLAlchemy</span>
                 </div>
             </div>
 
@@ -494,7 +515,35 @@
                     <span class="skill-tag px-3 py-1.5 rounded-lg text-sm">Celery</span>
                     <span class="skill-tag px-3 py-1.5 rounded-lg text-sm">Background Tasks</span>
                     <span class="skill-tag px-3 py-1.5 rounded-lg text-sm">Caching</span>
+                    <span class="skill-tag px-3 py-1.5 rounded-lg text-sm">Async Workflows</span>
                 </div>
+            </div>
+
+            <!-- Distributed Systems & Observability -->
+            <div class="glass p-6 rounded-2xl border border-gray-800 glass-hover">
+                <h3 class="text-lg font-bold text-white mb-4 flex items-center gap-2">
+                    <i class="fas fa-diagram-project text-indigo-400"></i> Distributed Systems & Observability
+                </h3>
+                <div class="flex flex-wrap gap-2">
+                    <span class="skill-tag px-3 py-1.5 rounded-lg text-sm">gRPC</span>
+                    <span class="skill-tag px-3 py-1.5 rounded-lg text-sm">Service-to-Service Communication</span>
+                    <span class="skill-tag px-3 py-1.5 rounded-lg text-sm">OpenTelemetry</span>
+                    <span class="skill-tag px-3 py-1.5 rounded-lg text-sm">OpenObserve</span>
+                    <span class="skill-tag px-3 py-1.5 rounded-lg text-sm">Structured Logging</span>
+                    <span class="skill-tag px-3 py-1.5 rounded-lg text-sm">Tracing</span>
+                    <span class="skill-tag px-3 py-1.5 rounded-lg text-sm">Production Debugging</span>
+                </div>
+            </div>
+
+            <!-- Currently Learning -->
+            <div class="glass p-6 rounded-2xl border border-gray-800 glass-hover">
+                <h3 class="text-lg font-bold text-white mb-4 flex items-center gap-2">
+                    <i class="fas fa-book-open text-indigo-400"></i> Currently Learning
+                </h3>
+                <div class="flex flex-wrap gap-2">
+                    <span class="skill-tag px-3 py-1.5 rounded-lg text-sm">Go · In Progress</span>
+                </div>
+                <p class="text-gray-400 text-sm mt-3">Exploring Go with a focus on backend development and service engineering.</p>
             </div>
 
             <!-- Testing & Performance -->
@@ -563,7 +612,7 @@
     <!-- ============================================================ -->
     <section id="experience" class="container py-10">
         <h2 class="section-title">
-            <i class="fas fa-briefcase"></i> Professional Experience
+            <i class="fas fa-briefcase"></i> Selected Engineering Work
         </h2>
 
         <div class="space-y-6">
@@ -575,14 +624,12 @@
                         <p class="text-indigo-400 font-medium mt-1">Backend Developer</p>
                     </div>
                 </div>
-                <p class="text-gray-300 mb-4 italic">Developed backend services for a Smart HR platform used by enterprise organizations.</p>
+                <p class="text-gray-300 mb-4 italic">Backend work on an enterprise Smart HR platform.</p>
                 <ul class="exp-list space-y-2">
-                    <li>Designed and developed RESTful APIs with Django REST Framework, following a versioned architecture (api/v1) for maintainability and future scalability.</li>
-                    <li>Implemented JWT authentication, RBAC, and role-based permissions, defining and testing access boundaries for HR staff, managers, and other organizational roles.</li>
-                    <li>Used Redis for caching to reduce unnecessary database queries and improve API response performance.</li>
-                    <li>Implemented Celery background tasks for time-consuming operations such as email and notification processing, keeping API responses responsive.</li>
-                    <li>Developed core HR workflows including professional, ethical, and cultural assessments, satisfaction services, task assignment, and integration/synchronization with external HR services.</li>
-                    <li>Wrote automated tests covering authentication, authorization, permissions, API behavior, and HTTP status codes, ensuring reliable and predictable backend behavior.</li>
+                    <li>Built versioned REST APIs with Django REST Framework for core HR workflows and external service integrations.</li>
+                    <li>Implemented JWT authentication and role-based access control, with clear permissions for different organizational roles.</li>
+                    <li>Used Redis caching and Celery background jobs to keep request handling responsive during time-consuming operations.</li>
+                    <li>Added automated tests around authentication, authorization, and API behavior to make changes safer to ship.</li>
                 </ul>
             </div>
 
@@ -594,13 +641,11 @@
                         <p class="text-indigo-400 font-medium mt-1">Backend Developer</p>
                     </div>
                 </div>
-                <p class="text-gray-300 mb-4 italic">Developed and maintained backend services for a product management platform handling diverse product data.</p>
+                <p class="text-gray-300 mb-4 italic">Backend and data engineering for a product management platform.</p>
                 <ul class="exp-list space-y-2">
-                    <li>Designed and maintained product data models for approximately 250 products with variations in size, color, material, and category.</li>
-                    <li>Used PostgreSQL indexing and optimized ORM queries to improve data retrieval and support efficient bulk updates across product records.</li>
-                    <li>Implemented product alias and synonym handling to support different names referring to the same product or concept, improving data consistency and searchability.</li>
-                    <li>Refactored database and backend components as requirements evolved, maintaining flexibility as the development team and project scope expanded.</li>
-                    <li>Collaborated with the development team to implement frequent database and business-logic changes based on evolving client and management requirements.</li>
+                    <li>Maintained product models covering roughly 250 products and their size, color, material, and category variations.</li>
+                    <li>Improved PostgreSQL data access with indexing and ORM query optimization, including bulk-update workflows.</li>
+                    <li>Added product aliases and synonym handling to improve consistency and make product search more useful.</li>
                 </ul>
             </div>
 
@@ -612,14 +657,11 @@
                         <p class="text-indigo-400 font-medium mt-1">Lead Backend Developer</p>
                     </div>
                 </div>
-                <p class="text-gray-300 mb-4 italic">Led backend development for AI-powered education and real-estate platforms.</p>
+                <p class="text-gray-300 mb-4 italic">Backend development across AI-assisted education and real-estate products, including a backend lead role.</p>
                 <ul class="exp-list space-y-2">
-                    <li>Led the backend development team and designed core backend services for an AI-powered online education platform, supporting students, instructors, and support managers.</li>
-                    <li>Implemented role-based permissions and workflows for course and instructor selection, support ticketing, profile completion, and instructor role transitions.</li>
-                    <li>Developed and tested authorization rules and business logic to ensure each user role had appropriate access to platform resources and actions.</li>
-                    <li>Developed backend services for an AI-powered real-estate web platform, including property registration, management, and intelligent property analysis.</li>
-                    <li>Integrated AI-based image and map analysis to extract approximate property information such as area, dimensions, and map characteristics from owner-submitted images.</li>
-                    <li>Implemented backend support for Persian voice-based property search, allowing users to search real-estate listings using natural spoken queries.</li>
+                    <li>Led backend development for an online education platform, shaping core services, role permissions, and workflows for students, instructors, and support teams.</li>
+                    <li>Built backend capabilities for an AI-assisted real-estate platform, covering property management, image and map analysis integrations, and Persian voice-based search.</li>
+                    <li>Worked across business logic, access control, and integrations to keep the platform workflows consistent for different user roles.</li>
                 </ul>
             </div>
 
@@ -631,15 +673,12 @@
                         <p class="text-indigo-400 font-medium mt-1">Technical Consultant & API/Database Team Lead</p>
                     </div>
                 </div>
-                <p class="text-gray-300 mb-4 italic">Developed backend, database, automation, and intelligent search solutions for a B2B construction and industrial products platform.</p>
+                <p class="text-gray-300 mb-4 italic">Backend, database, and automation work for a B2B construction and industrial products platform.</p>
                 <ul class="exp-list space-y-2">
-                    <li>Developed n8n automation workflows and messaging bots across Bale and Rubika, enabling automated product search and communication between the business and its customers.</li>
-                    <li>Designed and maintained a PostgreSQL product database containing 10,000+ products with inconsistent naming, multiple brands, languages, commercial terminology, and varied measurement formats.</li>
-                    <li>Improved product search and data consistency through database indexing, unique constraints, data normalization, and standardized product attributes such as size, brand, category, and title.</li>
-                    <li>Designed a JSON-based product metadata structure to extract and normalize key attributes from product data, enabling more accurate and structured search.</li>
-                    <li>Implemented search preprocessing to normalize user queries and extract product characteristics such as size and product terminology, including conversion between commercial, metric, and inch-based measurements.</li>
-                    <li>Built automated product price processing workflows that identified new products for insertion and updated existing products and their indexed data while preserving product records.</li>
-                    <li>Developed data structures and reporting workflows for monitoring user activity and business KPIs, supporting operational analysis and decision-making.</li>
+                    <li>Worked with a PostgreSQL catalog of 10,000+ products, improving data consistency across naming, brands, languages, and measurement formats.</li>
+                    <li>Improved product discovery through indexing, normalized attributes, structured metadata, and query preprocessing.</li>
+                    <li>Built n8n workflows and messaging-bot integrations across Bale and Rubika for product search and customer communication.</li>
+                    <li>Developed automated price-processing and reporting workflows to support catalog maintenance and operational visibility.</li>
                 </ul>
             </div>
         </div>
@@ -683,7 +722,7 @@
                     </div>
                     <div class="md:w-3/5">
                         <h3 class="text-xl md:text-2xl font-bold text-white mb-2"><i class="fas fa-shield-alt text-indigo-400 mr-2"></i> FastAPI Authentication</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed mb-4">A secure and production-oriented FastAPI authentication system with JWT, RBAC, session management, HttpOnly cookies, token rotation, and device fingerprinting. <strong class="text-indigo-300">106 tests passing.</strong></p>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-4">A security-focused FastAPI authentication project covering JWT, RBAC, session management, HttpOnly cookies, token rotation, and device fingerprinting. <strong class="text-indigo-300">106 tests passing.</strong></p>
                         <div class="flex flex-wrap gap-2 mb-4">
                             <span class="skill-tag px-3 py-1 rounded-full text-xs">FastAPI</span>
                             <span class="skill-tag px-3 py-1 rounded-full text-xs">Pydantic</span>
@@ -726,7 +765,7 @@
                     </div>
                     <div class="md:w-3/5">
                         <h3 class="text-xl md:text-2xl font-bold text-white mb-2"><i class="fas fa-key text-yellow-400 mr-2"></i> DRF Authentication JWT</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed mb-4">Modular, scalable JWT authentication system built with Django REST Framework. Includes user registration, login, token refresh, blacklist, and customizable permission logic. Designed for production-ready SaaS backends with atomic operations and clean API boundaries.</p>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-4">A modular JWT authentication implementation for Django REST Framework, with registration, login, token refresh, blacklist handling, and customizable permissions. The project emphasizes atomic operations and clear API boundaries.</p>
                         <div class="flex flex-wrap gap-2 mb-4">
                             <span class="skill-tag px-3 py-1 rounded-full text-xs">Django</span>
                             <span class="skill-tag px-3 py-1 rounded-full text-xs">DRF</span>
@@ -769,7 +808,7 @@
                     </div>
                     <div class="md:w-3/5">
                         <h3 class="text-xl md:text-2xl font-bold text-white mb-2"><i class="fas fa-lock text-green-400 mr-2"></i> Django Secure Auth</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed mb-4">A security-focused Django REST Framework authentication platform featuring JWT access/refresh tokens, refresh token rotation and reuse detection, Iranian phone OTP authentication, Redis-based rate limiting, session tracking, RBAC, audit logging, and device/IP tracking.</p>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-4">A Django REST Framework authentication project focused on token lifecycle security, refresh-token reuse detection, phone OTP, Redis rate limiting, session tracking, RBAC, and audit logging.</p>
                         <div class="flex flex-wrap gap-2 mb-4">
                             <span class="skill-tag px-3 py-1 rounded-full text-xs">Django</span>
                             <span class="skill-tag px-3 py-1 rounded-full text-xs">DRF</span>
@@ -883,7 +922,7 @@
 
                     <div class="md:w-3/5">
                         <h3 class="text-xl md:text-2xl font-bold text-white mb-2"><i class="fas fa-network-wired text-indigo-400 mr-2"></i> FastAPI AI Gateway</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed mb-4">Built with **FastAPI** using a clean, Pythonic architecture and **uv** for modern Python dependency and project management. The AI Gateway provides secure API authentication, JWT-based access and refresh token handling, session management, Redis-powered caching, and rate limiting to control request frequency and improve service reliability. It also includes structured API endpoints for AI chat interactions and user management, with interactive **Swagger UI** documentation and **Postman** collections for testing and validating API workflows.</p>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-4">Built with <strong class="text-indigo-300">FastAPI</strong> and <strong class="text-indigo-300">uv</strong>, this project brings together JWT authentication, session management, Redis-backed caching, and rate limiting. It exposes API workflows for AI chat and user management, with Swagger UI documentation and Postman collections for validation.</p>
                         <div class="flex flex-wrap gap-2 mb-4">
                             <span class="skill-tag px-3 py-1 rounded-full text-xs">Python</span>
                             <span class="skill-tag px-3 py-1 rounded-full text-xs">FastAPI</span>
@@ -931,14 +970,14 @@
             <!-- Soft Skills -->
             <div class="glass p-6 rounded-2xl border border-gray-800 glass-hover">
                 <h3 class="text-xl font-bold text-white mb-5 flex items-center gap-3">
-                    <i class="fas fa-user-check text-indigo-400"></i> Soft Skills
+                    <i class="fas fa-user-check text-indigo-400"></i> Working Style
                 </h3>
                 <div class="flex flex-wrap gap-3">
                     <span class="skill-tag px-4 py-2 rounded-full text-sm">Problem Solving</span>
-                    <span class="skill-tag px-4 py-2 rounded-full text-sm">Technical Leadership</span>
-                    <span class="skill-tag px-4 py-2 rounded-full text-sm">Clean Code Advocate</span>
-                    <span class="skill-tag px-4 py-2 rounded-full text-sm">Collaborative Debugging</span>
-                    <span class="skill-tag px-4 py-2 rounded-full text-sm">Continuous Learner</span>
+                    <span class="skill-tag px-4 py-2 rounded-full text-sm">Engineering Ownership</span>
+                    <span class="skill-tag px-4 py-2 rounded-full text-sm">Technical Collaboration</span>
+                    <span class="skill-tag px-4 py-2 rounded-full text-sm">Practical Refactoring</span>
+                    <span class="skill-tag px-4 py-2 rounded-full text-sm">Continuous Learning</span>
                 </div>
             </div>
         </div>
@@ -949,7 +988,7 @@
     <!-- ============================================================ -->
     <footer class="container py-12 text-center text-gray-500 text-sm border-t border-gray-800 mt-10">
         <p class="mb-2">Built with <i class="fas fa-heart text-red-500"></i> by <strong class="text-white">Moein Rezaie</strong></p>
-        <p class="text-xs">Always thinking about clean, sustainable, and scalable code.</p>
+        <p class="text-xs">Building thoughtfully. Learning continuously. Improving systems through real-world engineering.</p>
     </footer>
 
     <!-- ============================================================ -->
@@ -959,104 +998,152 @@
     <script src="https://cdn.jsdelivr.net/npm/glightbox@3.3.0/dist/js/glightbox.min.js"></script>
 
     <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            // 1. Initialize Swipers
-            const swiperConfig = {
-                slidesPerView: 1, spaceBetween: 10, loop: true,
-                pagination: { el: '.swiper-pagination', clickable: true, dynamicBullets: true },
-                navigation: { nextEl: '.swiper-button-next', prevEl: '.swiper-button-prev' }
-            };
-            ['.fastapi-swiper', '.drf-swiper', '.secure-swiper', '.ai-gateway-swiper'].forEach(selector => {
-                const el = document.querySelector(selector);
-                if (el) new Swiper(el, swiperConfig);
-            });
+        document.addEventListener('DOMContentLoaded', function () {
+            // Initialize each carousel independently so its controls stay local to that carousel.
+            if (typeof Swiper === 'function') {
+                document.querySelectorAll('.swiper').forEach((element) => {
+                    const pagination = element.querySelector('.swiper-pagination');
+                const nextButton = element.querySelector('.swiper-button-next');
+                const previousButton = element.querySelector('.swiper-button-prev');
+                const slideCount = element.querySelectorAll('.swiper-slide').length;
 
-            // 2. Initialize GLightbox (Automatically respects data-gallery attributes)
-            GLightbox({ 
-                selector: '.glightbox', 
-                touchNavigation: true, 
-                loop: true 
-            });
-
-            // 3. Typing Animation
-            const typingElement = document.getElementById('typing-text');
-            if (typingElement) {
-                const phrases = [
-                    "Backend Developer", 
-                    "Python Expert", 
-                    "Django & FastAPI Specialist", 
-                    "Clean Architecture Advocate"
-                ];
-                let phraseIndex = 0, charIndex = 0, isDeleting = false;
-                function typeEffect() {
-                    const currentPhrase = phrases[phraseIndex];
-                    if (isDeleting) {
-                        typingElement.textContent = currentPhrase.substring(0, charIndex - 1);
-                        charIndex--;
-                    } else {
-                        typingElement.textContent = currentPhrase.substring(0, charIndex + 1);
-                        charIndex++;
-                    }
-                    let typeSpeed = isDeleting ? 40 : 80;
-                    if (!isDeleting && charIndex === currentPhrase.length) { typeSpeed = 2000; isDeleting = true; } 
-                    else if (isDeleting && charIndex === 0) { isDeleting = false; phraseIndex = (phraseIndex + 1) % phrases.length; typeSpeed = 500; }
-                    setTimeout(typeEffect, typeSpeed);
-                }
-                typeEffect();
+                    new Swiper(element, {
+                        slidesPerView: 1,
+                        spaceBetween: 10,
+                        loop: slideCount > 1,
+                        pagination: pagination ? { el: pagination, clickable: true, dynamicBullets: true } : undefined,
+                        navigation: nextButton && previousButton
+                            ? { nextEl: nextButton, prevEl: previousButton }
+                            : undefined
+                    });
+                });
             }
 
-            // 4. Fetch REAL GitHub Stars
-            fetch('https://api.github.com/users/moeinrezai/repos')
-                .then(res => res.json())
-                .then(data => {
-                    if (Array.isArray(data)) {
-                        const totalStars = data.reduce((acc, repo) => acc + repo.stargazers_count, 0);
-                        const starsElement = document.getElementById('totalStars');
-                        if (starsElement) {
-                            starsElement.textContent = totalStars > 999 ? (totalStars / 1000).toFixed(1) + 'k' : totalStars;
-                        }
-                    }
-                })
-                .catch(err => {
-                    console.error('Failed to fetch GitHub stars:', err);
-                    const starsElement = document.getElementById('totalStars');
-                    if (starsElement) starsElement.textContent = 'N/A';
+            // Initialize the lightbox only when its library is available.
+            if (typeof GLightbox === 'function') {
+                GLightbox({
+                    selector: '.glightbox',
+                    touchNavigation: true,
+                    loop: true
                 });
+            }
 
-            // 5. Scroll to Top Button Logic
-            const scrollToTopBtn = document.getElementById('scrollToTop');
-            window.addEventListener('scroll', () => {
-                if (window.scrollY > 300) {
-                    scrollToTopBtn.classList.add('visible');
+            // Keep the page calm for visitors who prefer reduced motion.
+            const typingElement = document.getElementById('typing-text');
+            const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+            if (typingElement) {
+                const phrases = [
+                    'Backend Software Engineer',
+                    'Distributed Systems & Microservices',
+                    'Python · Django · FastAPI',
+                    'Exploring Go for Backend Engineering'
+                ];
+
+                if (prefersReducedMotion) {
+                    typingElement.textContent = phrases[0];
                 } else {
-                    scrollToTopBtn.classList.remove('visible');
-                }
-            });
-            scrollToTopBtn.addEventListener('click', () => {
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-            });
+                    let phraseIndex = 0;
+                    let charIndex = 0;
+                    let isDeleting = false;
 
-            // 6. Active Navigation Dots
+                    function typeEffect() {
+                        const currentPhrase = phrases[phraseIndex];
+                        charIndex += isDeleting ? -1 : 1;
+                        typingElement.textContent = currentPhrase.substring(0, charIndex);
+
+                        let delay = isDeleting ? 35 : 75;
+                        if (!isDeleting && charIndex === currentPhrase.length) {
+                            isDeleting = true;
+                            delay = 1800;
+                        } else if (isDeleting && charIndex === 0) {
+                            isDeleting = false;
+                            phraseIndex = (phraseIndex + 1) % phrases.length;
+                            delay = 450;
+                        }
+
+                        window.setTimeout(typeEffect, delay);
+                    }
+
+                    typeEffect();
+                }
+            }
+
+            // Sum stars across all public repositories (the GitHub API returns 30 by default).
+            async function updateGitHubStars() {
+                const starsElement = document.getElementById('totalStars');
+                if (!starsElement) return;
+
+                try {
+                    let page = 1;
+                    let totalStars = 0;
+                    const perPage = 100;
+
+                    while (true) {
+                        const response = await fetch(
+                            `https://api.github.com/users/moeinrezai/repos?per_page=${perPage}&page=${page}`
+                        );
+                        if (!response.ok) {
+                            throw new Error(`GitHub API returned ${response.status}`);
+                        }
+
+                        const repositories = await response.json();
+                        if (!Array.isArray(repositories)) {
+                            throw new Error('Unexpected GitHub API response');
+                        }
+
+                        totalStars += repositories.reduce(
+                            (sum, repository) => sum + (Number(repository.stargazers_count) || 0),
+                            0
+                        );
+
+                        if (repositories.length < perPage) break;
+                        page += 1;
+                    }
+
+                    starsElement.textContent = totalStars > 999
+                        ? `${(totalStars / 1000).toFixed(1)}k`
+                        : String(totalStars);
+                } catch (error) {
+                    console.error('Failed to fetch GitHub stars:', error);
+                    starsElement.textContent = '—';
+                }
+            }
+
+            updateGitHubStars();
+
+            // Scroll-to-top control.
+            const scrollToTopButton = document.getElementById('scrollToTop');
+            if (scrollToTopButton) {
+                window.addEventListener('scroll', () => {
+                    scrollToTopButton.classList.toggle('visible', window.scrollY > 300);
+                }, { passive: true });
+
+                scrollToTopButton.addEventListener('click', () => {
+                    window.scrollTo({ top: 0, behavior: prefersReducedMotion ? 'auto' : 'smooth' });
+                });
+            }
+
+            // Highlight the active section in the desktop navigation dots.
             const navDots = document.querySelectorAll('.nav-dot a');
             const sections = ['home', 'skills', 'experience', 'projects', 'languages'];
-            window.addEventListener('scroll', () => {
-                let current = '';
-                sections.forEach(id => {
+
+            function updateActiveNavigation() {
+                let currentSection = '';
+                sections.forEach((id) => {
                     const section = document.getElementById(id);
-                    if (section) {
-                        const sectionTop = section.offsetTop - 100;
-                        if (window.scrollY >= sectionTop) {
-                            current = id;
-                        }
+                    if (section && window.scrollY >= section.offsetTop - 110) {
+                        currentSection = id;
                     }
                 });
-                navDots.forEach(dot => {
-                    dot.classList.remove('active');
-                    if (dot.getAttribute('href') === '#' + current) {
-                        dot.classList.add('active');
-                    }
+
+                navDots.forEach((dot) => {
+                    dot.classList.toggle('active', dot.getAttribute('href') === `#${currentSection}`);
                 });
-            });
+            }
+
+            window.addEventListener('scroll', updateActiveNavigation, { passive: true });
+            updateActiveNavigation();
         });
     </script>
 </body>
